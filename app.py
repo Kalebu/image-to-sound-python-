@@ -21,5 +21,5 @@ def image_to_sound(path_to_image):
 
 
 if __name__ == "__main__":
-    image_to_sound("image.jpg")
+    image_to_sound("akshi.jpg")
     input()
